@@ -8,16 +8,22 @@ Fullstack developer (.NET Core + React / TypeScript) focused on backend architec
 
 C# · ASP.NET Core · NestJS · React 19 · TypeScript · Vue 3 · WPF · PostgreSQL · Redis · Kafka · RabbitMQ · Docker · nginx · GitHub Actions · Tauri
 
-## Highlights
+## Open repositories
 
-- **[Memiqa](https://dimitriy-tolstikov.github.io/portfolio/memiqa)** *(private repo)* — writer's knowledge base: ASP.NET Core 8 + React 19, JWT auth, Tauri desktop app
-- **[ai-support-agent](https://github.com/dimitriy-tolstikov/ai-support-agent)** — AI support agent: FastAPI + React/TS + PostgreSQL (RLS), LLM function calling, voice pipeline over Asterisk/SIP
-- **[mcp-codebase](https://github.com/dimitriy-tolstikov/mcp-codebase)** — MCP server for semantic codebase navigation (AST index for AI agents)
-- **[mcp-web-search](https://github.com/dimitriy-tolstikov/mcp-web-search)** — LLM-optimized web search MCP server with scraping, OCR, caching
-- **[Microservices](https://github.com/dimitriy-tolstikov/microservices)** — .NET 8 microservices over Kafka & RabbitMQ, outbox pattern, DLX
-- **[WarehouseSystem](https://github.com/dimitriy-tolstikov/WarehouseSystem)** — warehouse management: ASP.NET Core 9 + React 19 + PostgreSQL
-- **[geotracker](https://github.com/dimitriy-tolstikov/geotracker)** — realtime GPS tracking: .NET 8 + PostGIS + SignalR + Leaflet, 1M-point generator, Docker
-- **[TaskManager](https://github.com/dimitriy-tolstikov/TaskManager)** — task manager: Next.js + Prisma + PostgreSQL + shadcn/ui, Playwright e2e tests
-- **[Time-tracker](https://github.com/dimitriy-tolstikov/time-tracker)** — WPF work-time tracker with hourly stats and daily history
+Public code on GitHub — stack in short, then what the app does.
+
+- **[warehouseSystem](https://github.com/dimitriy-tolstikov/warehouseSystem)** — **ASP.NET · React · PostgreSQL** — warehouse stock, receipts, and shipments
+- **[time-tracker](https://github.com/dimitriy-tolstikov/time-tracker)** — **WPF · .NET · SQLite** — Windows desktop work-time tracker
+- **[TaskManager](https://github.com/dimitriy-tolstikov/TaskManager)** — **Next.js · Prisma · PostgreSQL** — personal task manager across life areas
+- **[mcp-web-search](https://github.com/dimitriy-tolstikov/mcp-web-search)** — **TypeScript · MCP** — web search and page fetch for AI agents
+- **[mcp-codebase](https://github.com/dimitriy-tolstikov/mcp-codebase)** — **TypeScript · MCP · PostgreSQL** — semantic codebase navigation for AI agents
 
 [All repositories](https://github.com/dimitriy-tolstikov?tab=repositories)
+
+## Portfolio (closed source)
+
+Case studies on the [portfolio site](https://dimitriy-tolstikov.github.io/portfolio/) — architecture, screenshots; repositories are private or not published.
+
+- **[Memiqa](https://dimitriy-tolstikov.github.io/portfolio/memiqa)** — **ASP.NET · React · Tauri** — typed knowledge-base builder (web + desktop)
+- **[Low-code platform](https://dimitriy-tolstikov.github.io/portfolio/lowcode)** — **.NET · React · PostgreSQL** — business-app constructor (UI, data, workflows)
+- **[DocMind](https://dimitriy-tolstikov.github.io/portfolio/docmind)** — **FastAPI · Qdrant · vLLM** — self-hosted RAG platform for documents
